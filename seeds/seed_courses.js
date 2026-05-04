@@ -1,0 +1,10 @@
+const courses = [
+  { code: "CS101", name: "Introduction to Programming", department: "Computer Science", credits: 3, instructor: "Prof. Hassan Al-Rashid", instructor_id: 1, capacity: 40, enrolled: 35, schedule: "Sun-Tue 08:00-09:30", room: "A1-101", semester: "Fall 2024", description: "Fundamentals of programming using Python.", department_id: 1 },
+  { code: "CS201", name: "Data Structures & Algorithms", department: "Computer Science", credits: 3, instructor: "Dr. Amina Youssef", instructor_id: 2, capacity: 35, enrolled: 30, schedule: "Mon-Wed 10:00-11:30", room: "A2-203", semester: "Fall 2024", description: "Trees, graphs, sorting algorithms, and complexity analysis.", department_id: 1 },
+  { code: "CS301", name: "Machine Learning", department: "Computer Science", credits: 4, instructor: "Prof. Hassan Al-Rashid", instructor_id: 1, capacity: 30, enrolled: 28, schedule: "Tue-Thu 13:00-14:30", room: "B1-301", semester: "Fall 2024", description: "Supervised and unsupervised learning, neural networks, model evaluation.", department_id: 1 },
+  { code: "IS101", name: "Database Systems", department: "Information Systems", credits: 3, instructor: "Dr. Omar Siddiqui", instructor_id: 3, capacity: 45, enrolled: 40, schedule: "Sun-Tue 10:00-11:30", room: "A1-202", semester: "Fall 2024", description: "Relational databases, SQL, normalization, and ER modeling.", department_id: 2 },
+  { code: "SE201", name: "Software Engineering", department: "Software Engineering", credits: 3, instructor: "Dr. Amina Youssef", instructor_id: 2, capacity: 35, enrolled: 25, schedule: "Mon-Wed 14:00-15:30", room: "A3-105", semester: "Fall 2024", description: "Agile methodologies, design patterns, and testing strategies.", department_id: 3 },
+  { code: "CS401", name: "Cybersecurity Fundamentals", department: "Computer Science", credits: 3, instructor: "Dr. Layla Haddad", instructor_id: 4, capacity: 30, enrolled: 22, schedule: "Tue-Thu 09:00-10:30", room: "B2-110", semester: "Fall 2024", description: "Network security, cryptography, and ethical hacking principles.", department_id: 1 },
+];
+
+module.exports = courses;
