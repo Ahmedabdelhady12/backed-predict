@@ -68,8 +68,12 @@ TEXT_TO_NUMERIC_MAP = {
         "Always": 0, "Sometimes": 1, "Rarely": 2, "Not at all": 3
     },
     "Self-learning Motivation Level": {
-        "Low": 0, "Medium": 1, "High": 2, "Very high": 3
-    },
+    "Very weak": 0,
+    "Weak": 1,
+    "Medium": 2,
+    "Strong": 3,
+    "Very strong": 4
+},
     "Self-confidence in Academic Success": {
         "Very weak": 0, "Weak": 1, "Medium": 2, "Strong": 3, "Very strong": 4
     },
@@ -79,9 +83,13 @@ TEXT_TO_NUMERIC_MAP = {
     "Ability to Manage Academic Stress": {
         "Very weak": 0, "Weak": 1, "Medium": 2, "Good": 3, "Excellent": 4
     },
-    "Study Skills (Note-taking and Organization)": {
-        "Very low": 0, "Low": 1, "Medium": 2, "High": 3, "Very high": 4
-    },
+   "Study Skills (Note-taking and Organization)": {
+    "Very weak": 0,
+    "Weak": 1,
+    "Medium": 2,
+    "Good": 3,
+    "Excellent": 4
+     },
     "Closest Personality Trait (Big Five)": {
         "Open to new experiences": 0, "Organized and committed": 1,
         "Social and outgoing": 2, "Cooperative and accepting of others": 3,
@@ -97,6 +105,12 @@ TEXT_TO_NUMERIC_MAP = {
     "Expected GPA at End of Semester": {
         "Less than 2.0": 0, "2.0 - 2.5": 1, "2.5 - 3.0": 2,
         "3.0 - 3.5": 3, "More than 3.5": 4
+    },
+    "Weekly Working Hours (Part-time Job)": {
+    "None": 0,
+    "1-10 hours": 1,
+    "11-20 hours": 2,
+    "More than 20 hours": 3
     },
     # الحقول الإضافية التي قد ترسلها الفرونت لكنها ليست في النموذج (سيتم تجاهلها لأن reindex يملؤها بصفر)
     "Age": {"Less than 18": 0, "18–20": 1, "21–23": 2, "More than 23": 3},
@@ -119,7 +133,6 @@ TEXT_TO_NUMERIC_MAP = {
     },
     "Academic Passion Level": {"Low": 0, "Medium": 1, "High": 2, "Very High": 3},
     "Study Concentration Level": {"Very low": 0, "Low": 1, "Medium": 2, "High": 3, "Very high": 4},
-    "Weekly Working Hours (Part-time Job)": {}   # إذا كان لديك قيم نصية أضفها
 }
 
 def convert_text_to_numeric(data):
